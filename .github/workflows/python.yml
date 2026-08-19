@@ -26,10 +26,10 @@ jobs:
       - run: pip install pytest pytest-cov -r requirements.txt
       - run: pytest --cov=webssh
       - run: mkdir -p coverage
-      - uses: tj-actions/coverage-badge-py@v2
+      - uses: tj-actions/coverage-badge-py@1788babcb24544eb5bbb6e0d374df5d1e54e670f # v2.0.4
         with:
           output: coverage/coverage.svg
-      - uses: JamesIves/github-pages-deploy-action@v4
+      - uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
         with:
           branch: coverage-badge
           folder: coverage
